@@ -13,8 +13,8 @@
 
 ForexFlow is a multi-asset **simulated paper-trading** platform across Forex (`EUR/USD`, `GBP/USD`, `USD/JPY`), Gold (`XAU/USD`), and Crypto (`BTC/USD`, `ETH/USD`). Traders start with a simulated `$100,000.00` account (`500x` account leverage) to inspect interactive OHLCV candlestick charts with server-computed EMA 20/50 overlays, size positions by account risk percentage, execute idempotent paper orders, run `EMA_CROSS_RSI` automation rules guarded by a 3% daily drawdown circuit breaker, and track live equity curves and P&L—without risking real capital.
 
-- **GitHub Repository:** [CodeCrafter-AT/Forexflow](https://github.com/CodeCrafter-AT/Forexflow)
-- **Live Web App:** [https://forexflow-ochre.vercel.app](https://forexflow-ochre.vercel.app)
+- **GitHub Repository:** [CodeCrafter-AT/Forexflow](https://github.com/CodeCrafter-AT/Forexflow-Application)
+- **Live Web App:** [https://forexflow-ochre.vercel.app](https://forexflow-ochre.vercel.app/dashboard)
 - **Android Availability:** Native Kotlin/Compose source in [`forexflow-android/`](./forexflow-android), automated [Android CI](./.github/workflows/android-ci.yml), and APK builds via [GitHub Releases](./.github/workflows/android-release.yml)
 - **Simulation Notice:** Educational paper-trading only—no real-money execution, brokerage connectivity, or financial advice.
 
