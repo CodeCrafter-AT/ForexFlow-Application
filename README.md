@@ -1,6 +1,6 @@
 # ForexFlow
 
-> **Full-Stack Forex, Gold & Crypto Paper-Trading Platform — Native Android (Jetpack Compose) + React Web + Express/SQLite Trading Engine
+> Full-Stack Forex, Gold & Crypto Paper-Trading Platform — Native Android (Jetpack Compose) + React Web + Express/SQLite Trading Engine
 
 [![Android CI](https://github.com/CodeCrafter-AT/Forexflow/actions/workflows/android-ci.yml/badge.svg)](https://github.com/CodeCrafter-AT/Forexflow/actions/workflows/android-ci.yml)
 [![Android Release](https://github.com/CodeCrafter-AT/Forexflow/actions/workflows/android-release.yml/badge.svg)](https://github.com/CodeCrafter-AT/Forexflow/actions/workflows/android-release.yml)
