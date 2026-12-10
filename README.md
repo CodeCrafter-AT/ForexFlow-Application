@@ -16,7 +16,7 @@ ForexFlow is a multi-asset **simulated paper-trading** platform across Forex (`E
 - **GitHub Repository:** [CodeCrafter-AT/Forexflow](https://github.com/CodeCrafter-AT/Forexflow-Application)
 - **Live Web App:** [https://forexflow-ochre.vercel.app](https://forexflow-ochre.vercel.app/dashboard)
 - **Android Availability:** Native Kotlin/Compose source in [`forexflow-android/`](./forexflow-android), automated [Android CI](./.github/workflows/android-ci.yml), and APK builds via [GitHub Releases](./.github/workflows/android-release.yml)
-- **Simulation Notice:** Educational paper-trading only—no real-money execution, brokerage connectivity, or financial advice.
+- Simulation Notice:** Educational paper-trading only—no real-money execution, brokerage connectivity, or financial advice.
 
 ---
 
