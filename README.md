@@ -195,7 +195,7 @@ All screenshots below were captured at `1080x2400` on an Android emulator (`Medi
 
 ### 6.9 Offline Read-Only Mode (`OfflineStatusBanner`)
 ![Offline Mode Screen](docs/screenshots/offline-mode.png)
-- **Purpose**: Preserve visibility of cached portfolio, chart, and trade history when network connectivity drops while preventing invalid mutations.
+- **Purpose**: Preserve visibility of cached portfolio, chart , and trade history when network connectivity drops while preventing invalid mutations.
 - **UI Elements & Interactions**: Persistent `Stale / Offline • Last updated ...` banner triggered by `NetworkStatusTracker`, Room-backed read-only views, and disabled order/close/automation/reset controls until connectivity returns.
 
 ---
