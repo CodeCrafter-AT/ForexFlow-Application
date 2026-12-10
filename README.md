@@ -107,7 +107,7 @@ Retail traders and learners often struggle with two gaps in basic demo apps: (1)
 | **Navigation & Lifecycle** | Navigation Compose `2.8.9`, `ProcessLifecycleOwner`, `LocalReducedMotion` | React Router `7.13` | — |
 | **Charting & Visualization** | Custom Compose `Canvas` (`CandlestickChart`, `EquityCurveCard`) | TradingView Lightweight Charts `5.1` | Server-computed EMA 20/50/200, RSI 14, ATR 14, S/R |
 | **Networking & Streaming** | Retrofit `2.11.0`, OkHttp `4.12.0`, OkHttp-SSE, Kotlinx Serialization `1.8.0` | `fetch` + browser `EventSource` | Express `5.2.1`, CORS, `/api/auth/*` rate limiter, SSE |
-| **DI & State** | Hilt `2.56.1` (`hiltNavigationCompose 1.2.0`), Kotlin Coroutines `1.10.1`, `StateFlow` | React Context + `localStorage` | In-memory quote/candle cache + `AutomationEngine` |
+| DI & State** | Hilt `2.56.1` (`hiltNavigationCompose 1.2.0`), Kotlin Coroutines `1.10.1`, `StateFlow` | React Context + `localStorage` | In-memory quote/candle cache + `AutomationEngine` |
 | **Database & Persistence** | Room `2.7.1`, Jetpack DataStore Preferences `1.1.4` | `localStorage` | SQLite3 `5.1.7` (`forexflow.db`) with `BEGIN IMMEDIATE` |
 | **Auth & Security** | Android Keystore (`AES/GCM/NoPadding`), `AuthInterceptor`, `network_security_config.xml` | JWT Bearer | `jsonwebtoken` `9.0.3` (24h HS256), `bcryptjs` `3.0.3` |
 | **Market Data APIs** | Backend REST/SSE + Frankfurter API (`api.frankfurter.app`) | Backend REST/SSE + Frankfurter API | Twelve Data REST API (with deterministic PRNG fallback) |
