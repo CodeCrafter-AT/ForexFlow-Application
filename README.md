@@ -47,7 +47,7 @@ ForexFlow is a multi-asset **simulated paper-trading** platform across Forex (`E
 
 ## 1. Project Overview
 
-### What It Is
+### What is it
 ForexFlow is an end-to-end trading terminal and risk-management workbench consisting of:
 - **`forexflow-backend/`**: An Express 5 + SQLite3 server acting as the single source of truth for market quotes, OHLCV candles, technical indicators, atomic margin/P&L accounting, and background `AutomationEngine` execution.
 - **`forexflow-android/`**: A native Android client built with Kotlin 2.1.20, Jetpack Compose (Material 3), Hilt DI, Room offline caching, Android Keystore AES-256-GCM token encryption, custom `Canvas` charting, and foreground-aware OkHttp-SSE streaming.
